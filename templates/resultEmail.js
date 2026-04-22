@@ -232,7 +232,7 @@ const resultEmailTemplate = ({
   <!-- HEADER -->
   <div class="header">
     <div class="logo">
-      <img src="https://brain-bench.vercel.app/black-theme-logo.svg" alt="BrainBench Logo" />
+      <img src="https://brain-bench-main.vercel.app/black-theme-logo.svg" alt="BrainBench Logo" />
     </div>
   </div>
 
